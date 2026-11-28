@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+:root { --ink:#11100f; --cream:#f4f0e8; --muted:#aaa39a; --gold:#c7ae83; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--ink); color:var(--cream); font-family:"DM Sans",sans-serif; overflow-x:hidden; }
+.grain { position:fixed; inset:0; pointer-events:none; z-index:5; opacity:.12; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E"); }
+.topbar { height:76px; padding:0 6vw; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #ffffff13; position:absolute; z-index:6; width:100%; }
+.brand,.top-link { color:#eee9df; text-decoration:none; font-size:10px; letter-spacing:.19em; font-weight:500; }
+.brand-mark { color:var(--gold); font-size:19px; vertical-align:middle; margin-right:9px; }
+.top-link { color:#bdb5aa; letter-spacing:.08em; text-transform:none; font-size:12px; }
+.top-link span { color:var(--gold); margin-left:8px; }
+.hero { min-height:900px; height:100vh; max-height:1100px; position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; padding:150px 20px 50px; isolation:isolate; }
+.eyebrow { font-size:9px; letter-spacing:.34em; color:#bcb4a8; display:flex; gap:13px; align-items:center; justify-content:center; }
+.eyebrow span { width:22px; height:1px; background:var(--gold); opacity:.8; }
+h1,h2 { font-family:"Playfair Display",serif; font-weight:400; letter-spacing:-.035em; }
+h1 { font-size:clamp(54px,7vw,91px); line-height:.99; margin:25px 0 15px; position:relative; z-index:2; }
+h1 em,h2 em { color:var(--gold); font-weight:400; }
+.intro { color:#b8b0a5; font-size:13px; letter-spacing:.025em; font-weight:300; margin:0; position:relative; z-index:2; }
+.portrait-wrap { width:min(340px,65vw); height:min(440px,54vh); min-height:310px; position:relative; margin:38px auto 0; display:flex; align-items:center; justify-content:center; }
+.portrait-halo { position:absolute; width:95%; height:90%; border:1px solid #c7ae8350; border-radius:48% 48% 42% 42%; transform:rotate(5deg); box-shadow:0 0 80px #c7ae8312; }
+.portrait { max-width:100%; max-height:100%; object-fit:contain; position:relative; z-index:1; filter:drop-shadow(0 22px 30px #0009); }
+.photo-caption { position:absolute; bottom:-16px; font-size:8px; letter-spacing:.3em; color:#9e968b; }
+.flower { position:absolute; width:clamp(120px,20vw,235px); opacity:.88; z-index:0; filter:drop-shadow(0 15px 20px #0005); }
+.flower-left { left:3%; top:34%; transform:rotate(-12deg); }
+.flower-right { right:2%; top:28%; transform:rotate(10deg); }
+.scroll-cue { position:absolute; bottom:35px; text-decoration:none; color:#8f887e; font-size:8px; letter-spacing:.25em; display:flex; flex-direction:column; align-items:center; gap:12px; }
+.scroll-cue span { width:1px; height:28px; background:linear-gradient(var(--gold),transparent); }
+.note-section { background:var(--cream); color:#27231f; min-height:430px; padding:95px 20px 90px; text-align:center; position:relative; }
+.section-flower { font-size:30px; color:#b69b6f; margin-bottom:22px; }
+.eyebrow.dark { color:#857d71; }
+h2 { font-size:clamp(39px,5vw,60px); line-height:1.05; margin:23px 0 19px; }
+h2 em { color:#9c8159; }
+.note-copy { max-width:440px; margin:0 auto; color:#716a61; font-size:13px; line-height:1.9; font-weight:300; }
+.signature { margin-top:28px; font-family:"Playfair Display",serif; font-style:italic; font-size:20px; color:#8d7655; }
+.signature span { font-style:normal; margin-left:5px; }
+footer { min-height:75px; display:flex; justify-content:center; align-items:center; gap:16px; color:#777067; font-size:8px; letter-spacing:.23em; }
+footer span { color:var(--gold); font-size:14px; }
+@media (max-width:650px) {
+  .topbar { height:64px; padding:0 22px; }
+  .brand { font-size:8px; letter-spacing:.13em; }
+  .top-link { font-size:10px; }
+  .hero { min-height:760px; height:100svh; padding-top:125px; }
+  h1 { font-size:clamp(51px,13vw,70px); margin-top:23px; }
+  .intro { max-width:290px; line-height:1.7; font-size:12px; }
+  .portrait-wrap { height:42vh; min-height:280px; width:min(270px,67vw); margin-top:38px; }
+  .flower { width:clamp(95px,29vw,150px); opacity:.7; }
+  .flower-left { left:-22px; top:48%; }
+  .flower-right { right:-25px; top:38%; }
+  .scroll-cue { bottom:25px; }
+  .note-section { padding:78px 25px; }
+}
